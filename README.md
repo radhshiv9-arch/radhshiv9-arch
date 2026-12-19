@@ -1,4 +1,4 @@
-# Raghavendra
+# Raghav
 ### Creative Builder · Observer · Explorer
 
 *Ideas deserve to become something.*
